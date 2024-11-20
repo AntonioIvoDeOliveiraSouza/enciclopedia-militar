@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:enciclopediamilitar/data/quadros_data.dart';
 import 'package:enciclopediamilitar/widgets/category_grid_item.dart';
-import 'package:enciclopediamilitar/screens/info_screen.dart';  // Importe a tela de detalhes
+import 'package:enciclopediamilitar/screens/info_screen.dart';  // Importa a tela info
 
 class QuadrosScreen extends StatelessWidget {
   const QuadrosScreen({super.key});

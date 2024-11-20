@@ -1,5 +1,4 @@
 //Base de dados
-
 import 'package:flutter/material.dart';
 import 'package:enciclopediamilitar/models/quadros.dart';
 

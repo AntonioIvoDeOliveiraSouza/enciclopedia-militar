@@ -12,7 +12,7 @@ class CategoryGridItem extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final String title = quadros?.name ?? patrono?.name ?? 'Item';
-    final Color color = quadros?.color ?? patrono?.color ?? Colors.grey;
+    final Color color = quadros?.color ?? patrono?.color ?? Colors.grey; //Se não tiver cor, nem nada, fica cinza
 
     return InkWell(
       onTap: () {
@@ -28,7 +28,7 @@ class CategoryGridItem extends StatelessWidget {
             ),
           );
         } else if (quadros != null) {
-          // Navegação com informações de um Patrono
+          // Navegação com informações de um Quadro
           Navigator.push(
             context,
             MaterialPageRoute(
