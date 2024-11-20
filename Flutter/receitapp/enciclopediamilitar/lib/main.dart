@@ -23,7 +23,7 @@ class MyApp extends StatelessWidget {
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
-
+  
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -64,7 +64,7 @@ class HomePage extends StatelessWidget {
 
       body: const TabBarView(children:[ //As barras e suas telas
         PatronosScreen(),
-        VeiculosScreen()
+        QuadrosScreen()
       ]),
 
       drawer: const Drawer( //Drawer
