@@ -1,6 +1,6 @@
 import 'package:enciclopediamilitar/data/quadros_data.dart';
 import 'package:flutter/material.dart';
-import 'package:enciclopediamilitar/data/patronos_data.dart';
+import 'package:enciclopediamilitar/models/patronos.dart';
 
 class InfoScreen extends StatelessWidget {
   final String title;
