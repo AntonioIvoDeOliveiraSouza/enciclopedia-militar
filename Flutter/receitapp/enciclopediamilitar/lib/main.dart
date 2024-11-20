@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'screens/patronos_screen.dart'; //Importação das abas
 import 'screens/quadros_screen.dart';
+import 'screens/sobre_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -67,10 +68,36 @@ class HomePage extends StatelessWidget {
         QuadrosScreen()
       ]),
 
-      drawer: const Drawer( //Drawer
+      drawer: Drawer( //Drawer
         backgroundColor: Color.fromARGB(255, 1, 134, 8),
+        child: ListView(
+          padding: EdgeInsets.zero,
+          children: [
+            DrawerHeader(
+              decoration: BoxDecoration(color: Colors.blue),
+              child: Text(
+                'Menu',
+              style: TextStyle(color: Colors.white, fontSize: 24),
+              ),
+            ),
+            ListTile(
+            leading: Icon(Icons.info),
+            title: Text(
+              'Sobre',
+              style: TextStyle(color: Colors.white),
+              ),
+            onTap: () {
+              Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (context) => SobreScreen(), // Tela sobre membros
+                ),
+              );
+            },
+            )
+          ]
+        )
       )
-    );
+    );  
   }
 }
 
