@@ -1,4 +1,4 @@
-import 'package:enciclopediamilitar/data/quadros_data.dart';
+import 'package:enciclopediamilitar/models/quadros.dart';
 import 'package:flutter/material.dart';
 import 'package:enciclopediamilitar/models/patronos.dart';
 
